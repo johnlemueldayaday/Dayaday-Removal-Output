@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional: add your custom CSS or Tailwind theme tokens below */
+/* e.g., :root { --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif; } */
+
+/* Hide default number input spinners so user types values without arrows */
+/* WebKit browsers (Chrome, Edge, Safari) */
+input[type=number]::-webkit-outer-spin-button,
+input[type=number]::-webkit-inner-spin-button {
+	-webkit-appearance: none;
+	margin: 0;
+}
+
+/* Firefox */
+input[type=number] {
+	-moz-appearance: textfield;
+}
+
+/* Ensure appearance is neutral across browsers */
+input[type=number] {
+	appearance: textfield;
+	-webkit-appearance: textfield;
+}
